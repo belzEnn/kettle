@@ -9,17 +9,29 @@
   "categories": [
     "Programming Languages"
   ],
+  "main": "./extension.js",
+  "activationEvents": ["onLanguage:kettle"],
   "contributes": {
-    "languages": [{
+  "languages": [
+    {
       "id": "kettle",
       "aliases": ["Kettle", "kettle"],
       "extensions": [".kettle"],
       "configuration": "./language-configuration.json"
-    }],
-    "grammars": [{
+    }
+  ],
+  "grammars": [
+    {
       "language": "kettle",
       "scopeName": "source.kettle",
       "path": "./syntaxes/kettle.tmLanguage.json"
-    }]
-  }
+    }
+  ],
+  "snippets": [
+    {
+      "language": "kettle",
+      "path": "./snippets/kettle.json"
+    }
+  ]
+}
 }
