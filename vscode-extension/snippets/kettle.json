@@ -1,0 +1,40 @@
+{
+  "Enum declaration": {
+    "scope": "kettle",
+    "prefix": "enum",
+    "body": ["enum ${1:Name} { ${2:VariantA}, ${3:VariantB} }"],
+    "description": "Enum declaration"
+  },
+  "Contract declaration": {
+    "scope": "kettle",
+    "prefix": "contract",
+    "body": [
+      "contract ${1:Name} {",
+      "    ${2:field}: ${3|bool,int,string|}",
+      "}"
+    ],
+    "description": "Contract declaration"
+  },
+  "Task declaration": {
+    "scope": "kettle",
+    "prefix": "task",
+    "body": [
+      "task ${1:Name} {",
+      "    goal: \"${2:що цей task досягає}\"",
+      "",
+      "    $0",
+      "}"
+    ],
+    "description": "Task declaration"
+  },
+  "Use block": {
+    "scope": "kettle",
+    "prefix": "use",
+    "body": [
+      "use ${1:ContractName} {",
+      "    ${2:field}: ${3:value}",
+      "}"
+    ],
+    "description": "Use block inside Task"
+  }
+}
