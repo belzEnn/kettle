@@ -1,0 +1,25 @@
+{
+  "name": "kettle-language-support",
+  "displayName": "Kettle Language Support",
+  "description": "Kettle language support",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.150.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "languages": [{
+      "id": "kettle",
+      "aliases": ["Kettle", "kettle"],
+      "extensions": [".kettle"],
+      "configuration": "./language-configuration.json"
+    }],
+    "grammars": [{
+      "language": "kettle",
+      "scopeName": "source.kettle",
+      "path": "./syntaxes/kettle.tmLanguage.json"
+    }]
+  }
+}

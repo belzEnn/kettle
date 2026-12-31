@@ -1,0 +1,56 @@
+{
+  "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+  "name": "Kettle",
+  "scopeName": "source.kettle",
+  "patterns": [
+    { "include": "#comment" },
+    { "include": "#string" },
+    { "include": "#keyword" },
+    { "include": "#type" },
+    { "include": "#constant" },
+    { "include": "#number" },
+    { "include": "#typename" },
+    { "include": "#field" }
+  ],
+  "repository": {
+    "comment": {
+      "name": "comment.line.double-slash.kettle",
+      "match": "//.*$"
+    },
+    "string": {
+      "name": "string.quoted.double.kettle",
+      "begin": "\"",
+      "end": "\"",
+      "patterns": [
+        {
+          "name": "constant.character.escape.kettle",
+          "match": "\\\\(\\\\|\"|n|t)"
+        }
+      ]
+    },
+    "keyword": {
+      "name": "keyword.control.kettle",
+      "match": "\\b(contract|task|use|enum|goal)\\b"
+    },
+    "type": {
+      "name": "storage.type.kettle",
+      "match": "\\b(bool|int|string)\\b"
+    },
+    "constant": {
+      "name": "constant.language.kettle",
+      "match": "\\b(true|false)\\b"
+    },
+    "number": {
+      "name": "constant.numeric.kettle",
+      "match": "\\b[0-9]+\\b"
+    },
+    "typename": {
+      "name": "entity.name.type.kettle",
+      "match": "\\b[A-Z][A-Za-z0-9_]*\\b"
+    },
+    "field": {
+      "name": "variable.other.member.kettle",
+      "match": "\\b[a-z_][A-Za-z0-9_]*(?=\\s*:)"
+    }
+  }
+}
