@@ -8,9 +8,10 @@ Kettle describes decisions about a project. A `contract` lists what must be deci
 - Comments run from `//` to the end of the line.
 - Identifiers: `[A-Za-z_][A-Za-z0-9_]*`.
 - Reserved words: `contract`, `task`, `use`, `enum`, `goal`, `bool`, `int`, `string`, `true`, `false`.
-- Whitespace and line breaks only separate tokens.
+- Whitespace only separates tokens. It consists of spaces, horizontal tabs and line breaks (LF, CRLF or CR).
 - Strings are double-quoted and fit on one line. Escapes: `\"`, `\\`, `\n`, `\t`.
-- Integers are non-negative and no larger than the `i64` maximum.
+- Integers are non-negative decimal numbers no larger than the `i64` maximum. Only `0` may start with a zero.
+- If an ASCII letter or underscore immediately follows the digits, the entire sequence of digits and identifier characters is one lexical error (E001). For example, `123abc` is invalid.
 
 ## 3. Types
 | Type | Value |
